@@ -2,16 +2,42 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <title>Nida’ya Özel</title>
+  <title>Mutlu Yıllar Nida</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
-    <h1 id="message">Doğum günün kutlu olsun Nida 💌</h1>
+    <h1 id="message">Mutlu Yıllar Nida 💌</h1>
+    <p>Bu sayfa, Nida'ya özel olarak hazırlanmıştır.</p>
     <div id="animation"></div>
     <p id="final" style="display:none;">Seninle filizlenen her şey güzel, Nida. 🌸</p>
   </div>
+
+  <!-- 🎵 Batsın Bu Dünya (Remix) müziği -->
+  <div style="width:0; height:0; overflow:hidden;">
+    <iframe 
+      src="https://www.youtube.com/embed/EQ7wwaBHZqU?autoplay=1&loop=1&playlist=EQ7wwaBHZqU" 
+      frameborder="0" 
+      allow="autoplay" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Lottie animasyon -->
   <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-  <script src="script.js"></script>
+  <script>
+    const animationDiv = document.getElementById("animation");
+    const player = document.createElement("lottie-player");
+    player.setAttribute("src", "https://assets10.lottiefiles.com/packages/lf20_1pxqjqps.json");
+    player.setAttribute("background", "transparent");
+    player.setAttribute("speed", "1");
+    player.setAttribute("style", "width: 300px; height: 300px; margin: auto;");
+    player.setAttribute("autoplay", "");
+    animationDiv.appendChild(player);
+
+    setTimeout(() => {
+      document.getElementById("final").style.display = "block";
+    }, 10000);
+  </script>
 </body>
 </html>
